@@ -63,3 +63,10 @@ git push -u origin add-about-me
 
 Put the link to your **merged pull request** in your Week 1b tutorial file and submit it on
 [eQIU](https://eqiu.qiu.edu.my/course/view.php?id=7852).
+
+## About me
+
+- **Name:** Heng Kai Sheng
+- **Programme:** Bachelor of Computer Science (BCS)
+- **One AI topic I am curious about:** Machine Learning for Football Analytics
+- **Why it interests me (one sentence):** I am interested in how machine learning can analyse football players' performance and identify players with similar playing styles.
