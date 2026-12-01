@@ -70,3 +70,4 @@ Put the link to your **merged pull request** in your Week 1b tutorial file and s
 - **Programme:** Bachelor of Computer Science (BCS)
 - **One AI topic I am curious about:** Machine Learning for Football Analytics
 - **Why it interests me (one sentence):** I am interested in how machine learning can analyse football players' performance and identify players with similar playing styles.
+I hope to apply machine learning techniques to red-world problems.
